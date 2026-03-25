@@ -1,6 +1,12 @@
 {
-  "status": "pending",
+  "status": "done",
   "origin": "plan",
   "planTitle": "Extension Icon",
-  "dependsOn": []
+  "dependsOn": [],
+  "baseCommit": "185321fed8f50888c589573214f0b571c0156408",
+  "schemaVersion": 1,
+  "startedAt": "2026-03-25T18:09:30.615Z",
+  "idempotencyKey": "hive-zed-extension-11-extension-icon-1",
+  "summary": "Created icon.svg:\n- 16x16 honeycomb hexagon design\n- Central hexagon with inner dot (bee/worker)\n- Partial adjacent hexagons for depth\n- Monochrome-friendly with currentColor\n- Added to extension.toml manifest",
+  "completedAt": "2026-03-25T18:13:37.629Z"
 }

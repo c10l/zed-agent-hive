@@ -1,3 +1,12 @@
+//! Agent Hive Zed Extension
+//! 
+//! Plan-first AI development workflow for Zed.
+
+pub mod hive;
+pub mod mcp;
+pub mod mcp_server;
+pub mod utils;
+
 use zed_extension_api::{self as zed, Result};
 
 struct AgentHiveExtension;
@@ -78,7 +87,7 @@ impl zed::Extension for AgentHiveExtension {
 
 impl AgentHiveExtension {
     fn handle_hive_status(&self, _args: Vec<String>) -> Result<zed::SlashCommandOutput> {
-        // TODO: Implement actual status check
+        // TODO: Implement actual status check using hive module
         let text = "Hive Status: No active feature.\n\nUse /hive-feature <name> to create a new feature.".to_string();
         Ok(zed::SlashCommandOutput {
             text,
@@ -91,7 +100,7 @@ impl AgentHiveExtension {
             return Err("Usage: /hive-feature <name>".into());
         }
         let name = &args[0];
-        // TODO: Implement actual feature creation
+        // TODO: Implement actual feature creation using hive::FeatureService
         let text = format!("Feature '{}' created.\n\nUse the Hive MCP tools to write a plan.", name);
         Ok(zed::SlashCommandOutput {
             text,
@@ -109,12 +118,12 @@ impl AgentHiveExtension {
         let action = &args[0];
         match action.as_str() {
             "read" => {
-                // TODO: Implement actual plan reading
+                // TODO: Implement actual plan reading using hive::PlanService
                 let text = "Plan: No plan found.\n\nUse the Hive MCP tools to write a plan.".to_string();
                 Ok(zed::SlashCommandOutput { text, sections: vec![] })
             }
             "approve" => {
-                // TODO: Implement actual plan approval
+                // TODO: Implement actual plan approval using hive::PlanService
                 let text = "Plan approved.\n\nUse /hive-task sync to generate tasks.".to_string();
                 Ok(zed::SlashCommandOutput { text, sections: vec![] })
             }
@@ -129,7 +138,7 @@ impl AgentHiveExtension {
         let action = &args[0];
         match action.as_str() {
             "list" => {
-                // TODO: Implement actual task listing
+                // TODO: Implement actual task listing using hive::TaskService
                 let text = "Tasks: No tasks found.\n\nUse /hive-plan approve first, then sync tasks.".to_string();
                 Ok(zed::SlashCommandOutput { text, sections: vec![] })
             }
@@ -138,7 +147,7 @@ impl AgentHiveExtension {
                     return Err("Usage: /hive-task start <task-name>".into());
                 }
                 let task = &args[1];
-                // TODO: Implement actual task start
+                // TODO: Implement actual task start using hive::WorktreeService
                 let text = format!("Task '{}' started in isolated worktree.", task);
                 Ok(zed::SlashCommandOutput { text, sections: vec![] })
             }
@@ -147,7 +156,7 @@ impl AgentHiveExtension {
                     return Err("Usage: /hive-task complete <task-name>".into());
                 }
                 let task = &args[1];
-                // TODO: Implement actual task completion
+                // TODO: Implement actual task completion using hive::WorktreeService
                 let text = format!("Task '{}' completed. Use hive_merge to integrate changes.", task);
                 Ok(zed::SlashCommandOutput { text, sections: vec![] })
             }

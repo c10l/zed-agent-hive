@@ -1,6 +1,12 @@
 {
-  "status": "pending",
+  "status": "done",
   "origin": "plan",
   "planTitle": "Extension Scaffold",
-  "dependsOn": []
+  "dependsOn": [],
+  "baseCommit": "185321fed8f50888c589573214f0b571c0156408",
+  "schemaVersion": 1,
+  "startedAt": "2026-03-25T18:09:30.602Z",
+  "idempotencyKey": "hive-zed-extension-01-extension-scaffold-1",
+  "summary": "Created Zed extension scaffold:\n- extension.toml with MCP server and 4 slash command registrations\n- Cargo.toml with zed_extension_api, serde, tokio, git2 dependencies\n- src/lib.rs with Extension trait, slash command handlers, and completions\n- LICENSE (AGPLv3)\n- README.md with documentation\n- .gitignore for Rust\n\nNote: cargo build verification requires Rust installation (not available in environment)",
+  "completedAt": "2026-03-25T18:13:37.626Z"
 }
