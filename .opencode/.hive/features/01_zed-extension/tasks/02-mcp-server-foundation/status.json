@@ -1,8 +1,11 @@
 {
-  "status": "pending",
+  "status": "done",
   "origin": "plan",
   "planTitle": "MCP Server Foundation",
   "dependsOn": [
     "01-extension-scaffold"
-  ]
+  ],
+  "summary": "Implemented MCP server foundation:\n- JSON-RPC 2.0 request/response types (src/mcp/types.rs)\n- All 18 Hive tool definitions with JSON Schema (src/mcp/tools.rs)\n- MCP server with initialize, tools/list, tools/call handlers (src/mcp_server.rs)\n- Content-length framing for stdio communication\n\nNote: Extension verification requires Zed installation",
+  "schemaVersion": 1,
+  "completedAt": "2026-03-25T18:22:05.314Z"
 }

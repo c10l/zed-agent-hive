@@ -1,8 +1,11 @@
 {
-  "status": "pending",
+  "status": "done",
   "origin": "plan",
   "planTitle": "Core Hive Operations - Feature & Plan",
   "dependsOn": [
     "01-extension-scaffold"
-  ]
+  ],
+  "summary": "Implemented core Hive operations:\n- FeatureService with create, get, list, update_status, complete (src/hive/feature.rs)\n- PlanService with read, write, approve, parse_tasks (src/hive/plan.rs)\n- FeatureStatus, TaskStatus, Feature, Task, WorktreeInfo types (src/hive/types.rs)\n- Path utilities for Hive directory structure (src/utils/paths.rs)\n- Unit tests for all services\n\nNote: Unit test execution requires Rust installation",
+  "schemaVersion": 1,
+  "completedAt": "2026-03-25T18:22:05.318Z"
 }
