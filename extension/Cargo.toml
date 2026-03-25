@@ -1,0 +1,13 @@
+[package]
+name = "zed-agent-hive-extension"
+version = "0.1.0"
+edition = "2021"
+authors = ["Agent Hive Contributors"]
+license = "AGPL-3.0"
+description = "Zed extension for Agent Hive - plan-first AI development workflow"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+zed_extension_api = "0.7"

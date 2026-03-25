@@ -15,6 +15,6 @@ Thumbs.db
 # Zed extension
 *.wasm
 
-# Hive worktrees (embedded git repos)
-.hive/.worktrees/
-.opencode/.hive/.worktrees/
+# Hive directories
+.hive/
+.opencode/

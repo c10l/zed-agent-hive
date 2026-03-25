@@ -9,7 +9,6 @@ icon = "icon.svg"
 
 [context_servers.hive-mcp]
 name = "Hive MCP"
-commands = ["mcp"]
 
 [slash_commands.hive-status]
 description = "Show current Hive feature and task status"
@@ -24,5 +23,5 @@ description = "Read or approve the current plan (actions: read, approve)"
 requires_argument = true
 
 [slash_commands.hive-task]
-description = "Manage tasks (actions: start, complete, list)"
+description = "Manage tasks (actions: list, sync)"
 requires_argument = true
