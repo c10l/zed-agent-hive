@@ -1,5 +1,5 @@
 {
-  "status": "pending",
+  "status": "done",
   "origin": "plan",
   "planTitle": "MCP Tool Implementations",
   "dependsOn": [
@@ -7,5 +7,8 @@
     "05-core-hive-operations---context--skills",
     "06-git-worktree-operations",
     "07-merge-operations"
-  ]
+  ],
+  "summary": "Wired up all 18 MCP tool handlers:\n- Created src/tools/handlers.rs with ToolContext\n- All tools connected to Hive services\n- JSON responses for success/error\n- Updated mcp_server.rs to use handlers module",
+  "schemaVersion": 1,
+  "completedAt": "2026-03-25T18:32:30.241Z"
 }
