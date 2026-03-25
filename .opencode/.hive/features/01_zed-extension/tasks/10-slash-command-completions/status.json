@@ -1,0 +1,8 @@
+{
+  "status": "pending",
+  "origin": "plan",
+  "planTitle": "Slash Command Completions",
+  "dependsOn": [
+    "09-slash-commands"
+  ]
+}

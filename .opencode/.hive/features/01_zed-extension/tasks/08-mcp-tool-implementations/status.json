@@ -1,0 +1,11 @@
+{
+  "status": "pending",
+  "origin": "plan",
+  "planTitle": "MCP Tool Implementations",
+  "dependsOn": [
+    "04-core-hive-operations---task--status",
+    "05-core-hive-operations---context--skills",
+    "06-git-worktree-operations",
+    "07-merge-operations"
+  ]
+}

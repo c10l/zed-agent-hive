@@ -1,0 +1,8 @@
+{
+  "status": "pending",
+  "origin": "plan",
+  "planTitle": "Slash Commands",
+  "dependsOn": [
+    "04-core-hive-operations---task--status"
+  ]
+}

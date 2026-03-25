@@ -1,0 +1,8 @@
+{
+  "status": "pending",
+  "origin": "plan",
+  "planTitle": "Git Worktree Operations",
+  "dependsOn": [
+    "04-core-hive-operations---task--status"
+  ]
+}

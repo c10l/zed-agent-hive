@@ -1,0 +1,8 @@
+{
+  "status": "pending",
+  "origin": "plan",
+  "planTitle": "Core Hive Operations - Task & Status",
+  "dependsOn": [
+    "03-core-hive-operations---feature--plan"
+  ]
+}

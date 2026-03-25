@@ -1,0 +1,8 @@
+{
+  "status": "pending",
+  "origin": "plan",
+  "planTitle": "Merge Operations",
+  "dependsOn": [
+    "06-git-worktree-operations"
+  ]
+}

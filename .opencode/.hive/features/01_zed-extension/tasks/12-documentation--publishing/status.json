@@ -1,0 +1,9 @@
+{
+  "status": "pending",
+  "origin": "plan",
+  "planTitle": "Documentation & Publishing",
+  "dependsOn": [
+    "08-mcp-tool-implementations",
+    "10-slash-command-completions"
+  ]
+}

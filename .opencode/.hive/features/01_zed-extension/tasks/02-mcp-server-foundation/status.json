@@ -1,0 +1,8 @@
+{
+  "status": "pending",
+  "origin": "plan",
+  "planTitle": "MCP Server Foundation",
+  "dependsOn": [
+    "01-extension-scaffold"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "status": "pending",
+  "origin": "plan",
+  "planTitle": "Core Hive Operations - Feature & Plan",
+  "dependsOn": [
+    "01-extension-scaffold"
+  ]
+}
