@@ -1,8 +1,11 @@
 {
-  "status": "pending",
+  "status": "done",
   "origin": "plan",
   "planTitle": "Merge Operations",
   "dependsOn": [
     "06-git-worktree-operations"
-  ]
+  ],
+  "summary": "Implemented merge operations:\n- MergeService with merge(strategy, message) operation\n- Three strategies: merge, squash, rebase\n- Cleanup worktree after successful merge\n- MergeStrategy enum and MergeResult type\n- Error handling with rollback for failed merges",
+  "schemaVersion": 1,
+  "completedAt": "2026-03-25T18:28:52.718Z"
 }

@@ -3,6 +3,7 @@
 //! Handles JSON-RPC communication for Model Context Protocol
 
 mod mcp;
+mod tools;
 
 use std::io::{self, BufRead, Write};
 
@@ -10,11 +11,12 @@ use anyhow::Result;
 use serde_json::Value;
 
 use crate::mcp::{
-    CallToolParams, CallToolResult, Content, InitializeParams, InitializeResult,
+    CallToolParams, CallToolResult, InitializeParams, InitializeResult,
     Implementation, JsonRpcError, JsonRpcRequest, JsonRpcResponse, ListToolsResult,
     ServerCapabilities, ToolsCapabilities, INVALID_PARAMS, METHOD_NOT_FOUND,
 };
 use crate::mcp::get_all_tools;
+use crate::tools::execute_tool;
 
 /// MCP Server state
 pub struct McpServer {
@@ -155,72 +157,10 @@ impl McpServer {
                 data: None,
             })?;
 
-        let result = self.execute_tool(&params.name, params.arguments);
+        // Execute the tool using the handlers module
+        let result = execute_tool(&params.name, params.arguments);
 
         Ok(serde_json::to_value(result)?)
-    }
-
-    /// Execute a tool by name
-    fn execute_tool(
-        &self,
-        name: &str,
-        _arguments: Option<serde_json::Map<String, Value>>,
-    ) -> CallToolResult {
-        // TODO: Wire up to actual Hive services
-        match name {
-            "hive_feature_create" => CallToolResult::text(
-                "Feature created. Use hive_plan_write to add a plan.",
-            ),
-            "hive_feature_complete" => CallToolResult::text(
-                "Feature marked as completed.",
-            ),
-            "hive_plan_write" => CallToolResult::text(
-                "Plan written. Open plan.md to review, then use hive_plan_approve.",
-            ),
-            "hive_plan_read" => CallToolResult::text(
-                "No plan found. Use hive_plan_write to create one.",
-            ),
-            "hive_plan_approve" => CallToolResult::text(
-                "Plan approved. Use hive_tasks_sync to generate tasks.",
-            ),
-            "hive_tasks_sync" => CallToolResult::text(
-                "Tasks synced from plan.",
-            ),
-            "hive_task_create" => CallToolResult::text(
-                "Task created.",
-            ),
-            "hive_task_update" => CallToolResult::text(
-                "Task updated.",
-            ),
-            "hive_worktree_start" => CallToolResult::text(
-                "Worktree created for task.",
-            ),
-            "hive_worktree_create" => CallToolResult::text(
-                "Resuming blocked task in worktree.",
-            ),
-            "hive_worktree_commit" => CallToolResult::text(
-                "Changes committed. Use hive_merge to integrate.",
-            ),
-            "hive_worktree_discard" => CallToolResult::text(
-                "Worktree discarded.",
-            ),
-            "hive_merge" => CallToolResult::text(
-                "Task branch merged.",
-            ),
-            "hive_context_write" => CallToolResult::text(
-                "Context file written.",
-            ),
-            "hive_status" => CallToolResult::text(
-                "{\"feature\": null, \"tasks\": []}",
-            ),
-            "hive_agents_md" => CallToolResult::text(
-                "AGENTS.md operation completed.",
-            ),
-            "hive_skill" => CallToolResult::text(
-                "Skill loaded.",
-            ),
-            _ => CallToolResult::error(format!("Unknown tool: {}", name)),
-        }
     }
 
     /// Write a JSON-RPC response with content-length framing

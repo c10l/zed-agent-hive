@@ -5,6 +5,7 @@
 pub mod hive;
 pub mod mcp;
 pub mod mcp_server;
+pub mod tools;
 pub mod utils;
 
 use zed_extension_api::{self as zed, Result};

@@ -1,8 +1,11 @@
 {
-  "status": "pending",
+  "status": "done",
   "origin": "plan",
   "planTitle": "Git Worktree Operations",
   "dependsOn": [
     "04-core-hive-operations---task--status"
-  ]
+  ],
+  "summary": "Implemented Git worktree operations:\n- WorktreeService with create, commit, discard, list operations\n- Uses git2 crate for repo operations, git CLI for worktree commands\n- Branch naming: hive/{feature}/{task}\n- Worktree path: .hive/.worktrees/{feature}/{task}\n- Includes cleanup on failure",
+  "schemaVersion": 1,
+  "completedAt": "2026-03-25T18:28:52.715Z"
 }
