@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+  <!-- Hexagonal honeycomb icon for Hive extension -->
+  <!-- Designed for monochrome conversion -->
+  
+  <!-- Central hexagon -->
+  <path 
+    d="M8 2 L12 4.5 L12 9.5 L8 12 L4 9.5 L4 4.5 Z" 
+    fill="none" 
+    stroke="currentColor" 
+    stroke-width="1.2"
+    stroke-linejoin="round"
+  />
+  
+  <!-- Inner detail dot (representing a bee/worker) -->
+  <circle cx="8" cy="7" r="1" fill="currentColor" opacity="0.7"/>
+  
+  <!-- Top-right hexagon hint (partial) -->
+  <path 
+    d="M12 4.5 L14.5 3 L14.5 7" 
+    fill="none" 
+    stroke="currentColor" 
+    stroke-width="1"
+    stroke-linecap="round"
+    opacity="0.4"
+  />
+  
+  <!-- Bottom-left hexagon hint (partial) -->
+  <path 
+    d="M4 9.5 L1.5 11 L1.5 7" 
+    fill="none" 
+    stroke="currentColor" 
+    stroke-width="1"
+    stroke-linecap="round"
+    opacity="0.4"
+  />
+</svg>
