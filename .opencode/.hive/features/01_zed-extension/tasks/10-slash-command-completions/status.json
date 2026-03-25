@@ -1,8 +1,11 @@
 {
-  "status": "pending",
+  "status": "done",
   "origin": "plan",
   "planTitle": "Slash Command Completions",
   "dependsOn": [
     "09-slash-commands"
-  ]
+  ],
+  "summary": "Implemented tab completions for slash commands:\n- hive-plan: read, approve\n- hive-task: list, sync, start, complete\n- Completion items with run_command flags",
+  "schemaVersion": 1,
+  "completedAt": "2026-03-25T18:34:06.367Z"
 }

@@ -1,8 +1,11 @@
 {
-  "status": "pending",
+  "status": "done",
   "origin": "plan",
   "planTitle": "Slash Commands",
   "dependsOn": [
     "04-core-hive-operations---task--status"
-  ]
+  ],
+  "summary": "Implemented slash commands with Hive service integration:\n- /hive-status: Lists all features with progress\n- /hive-feature: Creates features using FeatureService\n- /hive-plan: Reads/approves using PlanService\n- /hive-task: Lists/syncs using TaskService\n- All commands use actual Hive services\n- Workspace root from worktree context",
+  "schemaVersion": 1,
+  "completedAt": "2026-03-25T18:34:06.364Z"
 }
