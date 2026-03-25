@@ -1,8 +1,11 @@
 {
-  "status": "pending",
+  "status": "done",
   "origin": "plan",
   "planTitle": "Core Hive Operations - Context & Skills",
   "dependsOn": [
     "03-core-hive-operations---feature--plan"
-  ]
+  ],
+  "summary": "Implemented Context and Skill services:\n- ContextService with write, read, list, delete operations (src/hive/context.rs)\n- SkillService with load, list, exists operations (src/hive/skill.rs)\n- Priority search order: .opencode/skills > .claude/skills > .github/skills\n- ContextFileInfo and SkillInfo types for listings\n- Unit tests for both services",
+  "schemaVersion": 1,
+  "completedAt": "2026-03-25T18:25:45.926Z"
 }

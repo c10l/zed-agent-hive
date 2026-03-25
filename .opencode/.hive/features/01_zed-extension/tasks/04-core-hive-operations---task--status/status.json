@@ -1,8 +1,11 @@
 {
-  "status": "pending",
+  "status": "done",
   "origin": "plan",
   "planTitle": "Core Hive Operations - Task & Status",
   "dependsOn": [
     "03-core-hive-operations---feature--plan"
-  ]
+  ],
+  "summary": "Implemented Task and Status services:\n- TaskService with sync, create, update, list operations (src/hive/task.rs)\n- StatusService with comprehensive status reporting (src/hive/status.rs)\n- TaskStats for aggregating task counts\n- SyncResult for tracking created/existing tasks\n- Unit tests for both services",
+  "schemaVersion": 1,
+  "completedAt": "2026-03-25T18:25:45.924Z"
 }

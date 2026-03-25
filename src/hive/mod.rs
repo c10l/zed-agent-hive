@@ -9,6 +9,8 @@ mod task;
 mod status;
 mod context;
 mod skill;
+mod worktree;
+mod merge;
 
 pub use types::*;
 pub use feature::FeatureService;
@@ -17,3 +19,5 @@ pub use task::{TaskService, SyncResult};
 pub use status::{StatusService, FeatureStatusInfo, FeatureSummary};
 pub use context::{ContextService, ContextFile, ContextFileInfo};
 pub use skill::{SkillService, Skill, SkillInfo};
+pub use worktree::{WorktreeService, WorktreeInfo};
+pub use merge::{MergeService, MergeStrategy, MergeResult};
